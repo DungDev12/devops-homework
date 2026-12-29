@@ -1,0 +1,11 @@
+# Cập nhật danh sách gói
+sudo apt update
+
+# Cài đặt Certbot và plugin tích hợp tự động cho Nginx
+sudo apt install -y certbot python3-certbot-nginx
+
+# Kiểm tra version
+certbot --version
+
+# Certbot tự động cấp phát SSL
+sudo certbot --nginx -d api.domain.com
