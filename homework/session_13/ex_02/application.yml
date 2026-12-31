@@ -1,0 +1,22 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: ecommerce-backend
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health, prometheus
+  endpoint:
+    health:
+      show-details: always
+    shutdown:
+      enabled: false
+    env:
+      enabled: false
+  metrics:
+    tags:
+      application: ${spring.application.name}
